@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block content %}
+    {% if connected_users %}
+        <h2>Bonjour {{ connected_users[0] }}</h2>
+    {% else %}
+        <h2>Bonjour utilisateur anonyme</h2>
+    {% endif %}
+{% endblock %}
